@@ -31,7 +31,7 @@ Method Analyse() will open file and start analysing.  `hasTitles `is boolean arg
 
 After analyse we can use obj.Columns for access to analysed information.
 `obj.Columns` - vector of DSV_FieldInfo structures. `DSV_FieldInfo` { Title, Length, Type }
-`obj.Columns[index].Type` - will return all types that were found in the Column with index while analysing.
+`obj.Columns[index].Type` - will return all types that were found in the Column with index while analysing:
 ```
 0x01 - TEXT
 0x02 - NUMBER
